@@ -6,26 +6,43 @@ Welcome to the plataforma-streaming wiki!
 ## > Entidades:
 
 > > Plataforma: Una plataforma de streaming que permite a los usuarios acceder a diversos canales de contenido en tiempo real.
+
 > > Canal: Un canal dentro de una plataforma de streaming que presenta contenido en vivo a través de un streamer.
+
 > > Streamer: Una persona que realiza transmisiones en vivo a través de un canal de streaming.
+
 > > Red Social: Una plataforma en línea donde los streamers pueden compartir información y conectarse con su audiencia.
+
 > > Stream: Una transmisión en vivo realizada por un streamer en un canal de streaming.
+
 > > Categoría: Una clasificación o etiqueta que describe el contenido o el tema de un stream.
 
 ## > Relaciones:
 > > Plataforma tiene Canales: Una plataforma de streaming puede tener múltiples canales a los que los usuarios pueden acceder.
+
 > > Canal pertenece a una Plataforma: Un canal es parte de una plataforma de streaming específica.
+
 > > Canal tiene un Streamer: Un canal está asociado a un streamer que realiza transmisiones en vivo en ese canal.
+
 > > Streamer realiza Streams: Un streamer puede realizar múltiples streams en diferentes momentos.
+
 > > Streamer tiene Redes Sociales: Un streamer puede tener varias cuentas de redes sociales para interactuar con su audiencia.
+
 > > Stream pertenece a un Streamer: Un stream es realizado por un streamer en un canal específico.
+
 > > Stream tiene Categorías: Un stream puede estar etiquetado con una o varias categorías que describen su contenido.
 
-### > Otros términos:
+## > Otros términos:
 > > Logo: La representación gráfica o imagen que identifica visualmente a una plataforma.
+
 > > Banner: Una imagen visualmente atractiva que se muestra en un canal para atraer la atención de los espectadores.
+
 > > Descripción: Una breve descripción o información adicional sobre una plataforma, canal, streamer, stream o categoría.
+
 > > Empresa: Una entidad que patrocina una plataforma de streaming.
+
 > > NIT: Número de Identificación Tributaria, utilizado para identificar a una empresa o entidad legal.
+
 > > Nickname: Un nombre o apodo utilizado por un streamer para identificarse en línea.
+
 > > Imagen: Una representación visual o gráfica que se utiliza para ilustrar una categoría.
